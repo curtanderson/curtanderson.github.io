@@ -2,6 +2,7 @@
   "use strict";
 
   const PHOTOS = [
+    { path: "photos/IMG_9868.jpg", alt: "Blue-lit Ferris wheel above Christmas market stalls at night.", position: "50% 45%" },
     { path: "photos/arch.jpg", alt: "Ornate stone arch framed by pale foliage.", position: "50% 45%" },
     { path: "photos/beach.jpg", alt: "Rocky beach in warm evening light.", position: "50% 55%" },
     { path: "photos/bluewall.jpg", alt: "Small white window in a blue brick wall.", position: "50% 45%" },
